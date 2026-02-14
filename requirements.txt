@@ -1,0 +1,10 @@
+torch>=2.1.0
+torchaudio>=2.1.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.23.0
+numpy>=1.23
+soundfile>=0.12.1
+pydantic>=2.0.0
+tqdm>=4.65.0
+datasets[audio]>=2.14.0
+librosa>=0.10.1

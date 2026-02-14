@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+
+# Data / artifacts
+checkpoints/
+datasets/
+.cache/
+*.pt
+*.wav
+*.log
+.ipynb_checkpoints/
+
+# Editors/IDE
+.vscode/
+.idea/
