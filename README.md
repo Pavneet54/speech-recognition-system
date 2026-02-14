@@ -177,4 +177,4 @@ model.rnn = torch.quantization.quantize_dynamic(model.rnn, {torch.nn.LSTM, torch
 
 - Current training pipeline covers LibriSpeech; adding Common Voice support is straightforward via 🤗 Datasets (`datasets.load_dataset('mozilla-foundation/common_voice_XX', split=...)`).
 - Add bucketing sampler, scheduler warmup, and learning-rate decay.
-- Optional language model integration in beam search for further WER gains.
+- Optional language model integration in beam search for further WER gains.# speech-recognition-system
